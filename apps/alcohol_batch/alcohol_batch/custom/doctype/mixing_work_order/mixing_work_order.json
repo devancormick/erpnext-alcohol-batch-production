@@ -1,0 +1,133 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-01-02 16:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "batch_id",
+  "column_break_1",
+  "status",
+  "start_time",
+  "end_time",
+  "section_break_1",
+  "tank_identifier",
+  "input_batches",
+  "section_break_2",
+  "density",
+  "temperature",
+  "calculated_abv",
+  "section_break_3",
+  "output_quantity_liters",
+  "dilution_water_liters"
+ ],
+ "fields": [
+  {
+   "fieldname": "batch_id",
+   "fieldtype": "Link",
+   "label": "Batch ID",
+   "options": "Batch",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Draft\nIn Progress\nCompleted",
+   "reqd": 1
+  },
+  {
+   "fieldname": "start_time",
+   "fieldtype": "Datetime",
+   "label": "Start Time"
+  },
+  {
+   "fieldname": "end_time",
+   "fieldtype": "Datetime",
+   "label": "End Time"
+  },
+  {
+   "fieldname": "section_break_1",
+   "fieldtype": "Section Break",
+   "label": "Mixing Setup"
+  },
+  {
+   "fieldname": "tank_identifier",
+   "fieldtype": "Link",
+   "label": "Tank Identifier",
+   "options": "Tank",
+   "reqd": 1
+  },
+  {
+   "fieldname": "input_batches",
+   "fieldtype": "Table",
+   "label": "Input Batches",
+   "options": "Mixing Input Batch"
+  },
+  {
+   "fieldname": "section_break_2",
+   "fieldtype": "Section Break",
+   "label": "Measurements"
+  },
+  {
+   "fieldname": "density",
+   "fieldtype": "Float",
+   "label": "Density (g/mL)"
+  },
+  {
+   "fieldname": "temperature",
+   "fieldtype": "Float",
+   "label": "Temperature (°C)"
+  },
+  {
+   "fieldname": "calculated_abv",
+   "fieldtype": "Float",
+   "label": "Calculated ABV (%)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_3",
+   "fieldtype": "Section Break",
+   "label": "Output"
+  },
+  {
+   "fieldname": "output_quantity_liters",
+   "fieldtype": "Float",
+   "label": "Output Quantity (Liters)"
+  },
+  {
+   "fieldname": "dilution_water_liters",
+   "fieldtype": "Float",
+   "label": "Dilution Water (Liters)"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-01-02 16:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Alcohol Batch",
+ "name": "Mixing Work Order",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}
