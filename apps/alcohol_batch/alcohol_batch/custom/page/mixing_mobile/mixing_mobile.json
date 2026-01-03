@@ -1,0 +1,12 @@
+{
+ "content": "<div class=\"mobile-mixing-page\">\n\t<div class=\"page-header\">\n\t\t<h1>Mixing Stage</h1>\n\t</div>\n\t\n\t<div class=\"mobile-form\">\n\t\t<div class=\"form-group\">\n\t\t\t<label>Batch ID</label>\n\t\t\t<input type=\"text\" class=\"form-control\" id=\"batch_id\" placeholder=\"Enter Batch ID\" />\n\t\t</div>\n\t\t\n\t\t<div class=\"form-group\">\n\t\t\t<label>Tank</label>\n\t\t\t<select class=\"form-control\" id=\"tank_identifier\">\n\t\t\t\t<option value=\"\">Select Tank</option>\n\t\t</select>\n\t\t</div>\n\t\t\n\t\t<div class=\"form-group\">\n\t\t\t<label>Density (g/mL)</label>\n\t\t\t<input type=\"number\" class=\"form-control\" id=\"density\" placeholder=\"0.000\" step=\"0.001\" />\n\t\t</div>\n\t\t\n\t\t<div class=\"form-group\">\n\t\t\t<label>Temperature (°C)</label>\n\t\t\t<input type=\"number\" class=\"form-control\" id=\"temperature\" placeholder=\"0.0\" step=\"0.1\" />\n\t\t</div>\n\t\t\n\t\t<div class=\"form-group\">\n\t\t\t<label>Output Quantity (Liters)</label>\n\t\t\t<input type=\"number\" class=\"form-control\" id=\"output_quantity\" placeholder=\"0.00\" step=\"0.01\" />\n\t\t</div>\n\t\t\n\t\t<div class=\"button-group\">\n\t\t\t<button class=\"btn btn-primary btn-large\" onclick=\"startMixing()\">Start Mixing</button>\n\t\t\t<button class=\"btn btn-success btn-large\" onclick=\"completeMixing()\">Complete Mixing</button>\n\t\t</div>\n\t</div>\n</div>",
+ "docstatus": 0,
+ "doctype": "Web Page",
+ "idx": 0,
+ "modified": "2026-01-02 20:00:00.000000",
+ "name": "mixing-mobile",
+ "owner": "Administrator",
+ "published": 1,
+ "route": "mixing-mobile",
+ "title": "Mixing Stage - Mobile"
+}

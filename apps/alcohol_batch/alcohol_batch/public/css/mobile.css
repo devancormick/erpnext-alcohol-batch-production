@@ -1,0 +1,123 @@
+/* Mobile-First Styles for Alcohol Batch Production */
+
+.mobile-processing-page,
+.mobile-mixing-page,
+.mobile-bottling-page {
+	padding: 20px;
+	max-width: 100%;
+	margin: 0 auto;
+}
+
+.page-header {
+	text-align: center;
+	margin-bottom: 30px;
+}
+
+.page-header h1 {
+	font-size: 28px;
+	font-weight: bold;
+	margin-bottom: 10px;
+	color: #333;
+}
+
+.page-header .subtitle {
+	font-size: 16px;
+	color: #666;
+	margin: 0;
+}
+
+.mobile-form {
+	background: #fff;
+	border-radius: 8px;
+	padding: 20px;
+	box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.form-group {
+	margin-bottom: 20px;
+}
+
+.form-group label {
+	display: block;
+	font-size: 16px;
+	font-weight: 600;
+	margin-bottom: 8px;
+	color: #333;
+}
+
+.form-control {
+	width: 100%;
+	padding: 12px;
+	font-size: 18px;
+	border: 2px solid #ddd;
+	border-radius: 6px;
+	box-sizing: border-box;
+}
+
+.form-control:focus {
+	outline: none;
+	border-color: #007bff;
+}
+
+.button-group {
+	display: flex;
+	flex-direction: column;
+	gap: 15px;
+	margin-top: 30px;
+}
+
+.btn {
+	padding: 16px 24px;
+	font-size: 18px;
+	font-weight: 600;
+	border: none;
+	border-radius: 6px;
+	cursor: pointer;
+	text-align: center;
+	transition: background-color 0.3s;
+}
+
+.btn-large {
+	min-height: 60px;
+}
+
+.btn-primary {
+	background-color: #007bff;
+	color: white;
+}
+
+.btn-primary:hover {
+	background-color: #0056b3;
+}
+
+.btn-success {
+	background-color: #28a745;
+	color: white;
+}
+
+.btn-success:hover {
+	background-color: #218838;
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+	.mobile-processing-page,
+	.mobile-mixing-page,
+	.mobile-bottling-page {
+		padding: 15px;
+	}
+	
+	.page-header h1 {
+		font-size: 24px;
+	}
+	
+	.form-control {
+		font-size: 16px;
+		padding: 10px;
+	}
+	
+	.btn {
+		font-size: 16px;
+		padding: 14px 20px;
+	}
+}

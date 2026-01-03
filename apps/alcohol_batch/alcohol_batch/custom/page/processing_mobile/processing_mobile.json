@@ -1,0 +1,12 @@
+{
+ "content": "<div class=\"mobile-processing-page\">\n\t<div class=\"page-header\">\n\t\t<h1>Processing Stage</h1>\n\t</div>\n\t\n\t<div class=\"mobile-form\">\n\t\t<div class=\"form-group\">\n\t\t\t<label>Batch ID</label>\n\t\t\t<input type=\"text\" class=\"form-control\" id=\"batch_id\" placeholder=\"Enter Batch ID\" />\n\t\t</div>\n\t\t\n\t\t<div class=\"form-group\">\n\t\t\t<label>Input Quantity (Liters)</label>\n\t\t\t<input type=\"number\" class=\"form-control\" id=\"input_quantity\" placeholder=\"0.00\" step=\"0.01\" />\n\t\t</div>\n\t\t\n\t\t<div class=\"form-group\">\n\t\t\t<label>Tote Number</label>\n\t\t\t<select class=\"form-control\" id=\"tote_number\">\n\t\t\t\t<option value=\"\">Select Tote</option>\n\t\t\t</select>\n\t\t</div>\n\t\t\n\t\t<div class=\"button-group\">\n\t\t\t<button class=\"btn btn-primary btn-large\" onclick=\"startProcessing()\">Start Processing</button>\n\t\t\t<button class=\"btn btn-success btn-large\" onclick=\"completeProcessing()\">Complete Processing</button>\n\t\t</div>\n\t</div>\n</div>",
+ "docstatus": 0,
+ "doctype": "Web Page",
+ "idx": 0,
+ "modified": "2026-01-02 20:00:00.000000",
+ "name": "processing-mobile",
+ "owner": "Administrator",
+ "published": 1,
+ "route": "processing-mobile",
+ "title": "Processing Stage - Mobile"
+}
