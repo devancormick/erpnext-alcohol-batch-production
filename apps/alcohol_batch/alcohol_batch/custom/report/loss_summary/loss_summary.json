@@ -1,0 +1,27 @@
+{
+ "add_total_row": 1,
+ "columns": [],
+ "creation": "2026-01-02 22:00:00.000000",
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [],
+ "idx": 0,
+ "is_standard": "No",
+ "json": "",
+ "modified": "2026-01-02 22:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Alcohol Batch",
+ "name": "Loss Summary",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "query": "SELECT\n\tbt.batch_id as 'Batch ID',\n\tbt.production_stage as 'Production Stage',\n\tbt.status as 'Status',\n\tbt.input_quantity as 'Input (Liters)',\n\tbt.output_quantity as 'Output (Liters)',\n\tbt.calculated_loss as 'Loss (Liters)',\n\tbt.loss_percentage as 'Loss (%)',\n\tbt.closed_date as 'Closed Date'\nFROM\n\t`tabBatch Traceability` bt\nWHERE\n\tbt.status = 'Closed'\nORDER BY\n\tbt.closed_date DESC",
+ "report_name": "Loss Summary",
+ "report_type": "Query Report",
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "add_total_row": 1
+}
